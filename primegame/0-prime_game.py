@@ -3,7 +3,10 @@
 
 
 def isWinner(x, nums):
-    """Retourne le joueur ayant remporté le plus de manches, ou None en cas d'égalité."""
+    """Retourne le joueur ayant remporté le plus de manches.
+
+    Renvoie None en cas d'égalité.
+    """
     if x <= 0 or not nums:
         return None
 
